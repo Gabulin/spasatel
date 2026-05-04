@@ -1,0 +1,25 @@
+.footer {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4rem;
+    .footer-copy {
+      font-size: 1rem;
+      color: var(--white-50);
+      font-weight: 400;
+    }
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      a {
+        font-size: 1rem;
+        color: var(--white-50);
+        font-weight: 400;
+      }
+    }
+
+  }
+}

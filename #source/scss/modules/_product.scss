@@ -1,0 +1,95 @@
+.index_product {
+   &__container {
+        .text {
+            .product_text_content {
+                margin-bottom: 6.25rem;
+            }
+        }
+        .content {
+            display: flex;
+            gap: 1rem;
+            @media (max-width:991px) {
+                flex-direction: column-reverse;
+            }
+            .info_tile {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+                padding: 1rem 2.5rem;
+                background-color: var(--white-10);
+                border-radius: 1rem;
+                max-height: fit-content;
+                @media (max-width:991px) {
+                    flex-direction: row;
+                    transform: translateY(-2rem);
+                }
+                @media (max-width:550px) {
+                    flex-direction: column;
+                    gap: 1rem;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 1rem;
+                }
+                &__item {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    padding-right: 8rem;
+                    &:not(:last-child) {
+                        @media (min-width:992px) {
+                            padding-bottom: 1.5rem;
+                            border-bottom: 1px solid var(--white-10);
+                        }
+                    }
+                    span {
+                        color: var(--white-30);
+                        font-size: 1rem;
+                        font-weight: 400;
+                    }
+                    p {
+                        color: var(--white);
+                        font-size: 1.5rem;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+                    @media (max-width:991px) {
+                        
+                        p {
+                            font-size: 1.2rem;
+                        }
+                        padding-right: 0;
+                        @media (min-width:550px) {
+                            padding-bottom: 0;
+                            &:not(:last-child) {
+                            padding-right: 1.5rem;
+                            border-right: 1px solid var(--white-10);
+                        }
+                        }
+                        
+                    }
+                    @media (max-width:550px) {
+                        width: 100%;
+                        align-items: center;
+                        &:not(:last-child) {
+                            padding-bottom: 1rem;
+                            border-bottom: 1px solid var(--white-10);
+                    }
+                    }
+                }
+            }
+            .info_video {
+                max-width: 60%;
+                transform: translateY(-6rem);
+                @media (max-width:1880px) {
+                    max-width: 70%;
+                }
+                @media (max-width:1600px) {
+                    max-width: 60%;
+                }
+                @media (max-width:991px) {
+                    max-width: 100%;
+                }
+            }
+        }
+   } 
+}

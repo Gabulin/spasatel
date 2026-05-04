@@ -1,0 +1,42 @@
+.index_about {
+  position: relative;
+  .about-back-img {
+    position: absolute;
+    height: 100%;
+    top: -2rem;
+    right: 0;
+  }
+  &__container {
+
+  }
+
+  
+  .about-swiper-container {
+    overflow: hidden;
+    .about-swiper {
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      @media (max-width: 550px) {
+        flex-direction: column-reverse;
+      }
+      .about-swiper-nav {
+        justify-content: flex-end;
+        margin-right: 0;
+        margin-left: auto;
+        margin-bottom: 2.5rem;
+        @media (max-width: 550px) {
+          margin-bottom: 0;
+          margin-top: 2.5rem;
+        }
+      }
+
+      .swiper-slide {
+        img {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+}

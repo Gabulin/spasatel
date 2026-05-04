@@ -1,0 +1,59 @@
+.index_contacts {
+    &__container {
+        .contacts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      @media (max-width:1200px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      @media (max-width:991px) {
+        grid-template-columns: repeat(1, 1fr);
+      }
+      &_item {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 1rem;
+        overflow: hidden;
+        padding: 2rem;
+        color: var(--white);
+        p {
+          font-size: 1.1rem;
+          font-weight: 500;
+          margin: 0;
+        }
+        span {
+          color: var(--white-50);
+          font-size: 1rem;
+          font-weight: 500;
+        }
+        .links {
+          margin-top: 1rem;
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          a {
+            color: var(--white);
+            transition: 0.3s ease;
+            &:hover {
+              opacity: 0.8;
+            }
+          }
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          z-index: -1;
+          left: -5%;
+          top: -5%;
+          width: 110%;
+          height: 110%;
+          background: rgba(255, 255, 255, 0.05);
+          filter: blur(15px);
+        }
+      }
+    }
+    }
+}

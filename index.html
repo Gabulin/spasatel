@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Заголовок страницы</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="img/favicon.ico" rel="shortcut icon" />
+    <link
+      href="css/bootstrap.min.css"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="css/all.min.css"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="css/animate.css"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="css/jquery.mCustomScrollbar.min.css"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/fancybox.css" />
+    <link
+      href="css/style.css"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="css/style.css.map"
+      media="screen"
+      rel="stylesheet"
+      type="text/css"
+    />
+  </head>
+  <body>
+    <div
+      id="pre-loader"
+      class="pre-loader"
+      style="opacity: 0; display: none"
+    ></div>
+    <div class="fader"></div>
+    <div class="header header--index">
+      <div class="container">
+        <div class="header__container">
+          <a href="#">
+            <img class="img-fluid" src="img/logo.png" />
+          </a>
+          <div class="buttons">
+            <a href="#" class="order"> Заказать </a>
+            <a href="#">
+              <svg
+                width="42"
+                height="42"
+                viewBox="0 0 42 42"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="42" height="42" rx="21" fill="#B71920" />
+                <path
+                  d="M14 21.7717V20.2178H25.3617L22.1874 16.9619L23.1253 16L28 21L23.1253 26L22.1874 25.0381L25.372 21.7717H14Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <main class="index-page">
+      <section class="hero margin-s">
+        <div class="container">
+          <div class="hero__container">
+            <div class="swiper my-banner-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <picture>
+                    <source
+                      srcset="img/banner-desk.jpg"
+                      media="(min-width: 1025px)"
+                    />
+                    <source
+                      srcset="img/banner-tab.jpg"
+                      media="(min-width: 768px)"
+                    />
+                    <img
+                      class="img-fluid"
+                      src="img/banner-mob.jpg"
+                      alt="Баннер 1"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+              </div>
+              <!-- <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-pagination"></div>-->
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="index_about margin-m">
+        <img class="about-back-img" src="img/aboutback.png" />
+        <div class="container">
+          <div class="index_about__container">
+            <div class="nav-title">
+              <p>О компании</p>
+              <div class="nav-title_line"></div>
+            </div>
+            <h2 class="basic_title">ООО «Спасатель Диджитал»</h2>
+            <div class="about_content classic_content">
+              <p>
+                ООО «Спасатель Диджитал» – молодая и энергичная компания,
+                объединяющая специалистов в области автоматизации промышленных
+                предприятий с опытом работы в угольной, химической, соленой и
+                рудной промышленности 15-20 лет.
+              </p>
+              <p>
+                С 2019 года наш профессиональный коллектив успешно разрабатывает
+                и производит отечественные вендинговые автоматизированные
+                терминалы и программное обеспечение Spasatel Soft, привнося
+                инновационные решения в горнодобывающую отрасль.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="about-swiper-container">
+          <div class="swiper about-swiper container">
+            <div class="about-swiper-nav custom-nav">
+              <div class="swiper-button-prev about-swiper-prev">
+                <svg
+                  width="42"
+                  height="42"
+                  viewBox="0 0 33 33"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    width="33"
+                    height="33"
+                    rx="16.5"
+                    transform="matrix(-1 0 0 1 33 0)"
+                    fill="#B71920"
+                  />
+                  <path
+                    d="M22 17.6173V16.3742H13.073L15.567 13.7696L14.8301 13L11 17L14.8301 21L15.567 20.2304L13.0649 17.6173H22Z"
+                    fill="white"
+                  />
+                </svg>
+              </div>
+              <div class="swiper-button-next about-swiper-next">
+                <svg
+                  width="42"
+                  height="42"
+                  viewBox="0 0 33 33"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect width="33" height="33" rx="16.5" fill="#B71920" />
+                  <path
+                    d="M11 17.6173V16.3742H19.927L17.433 13.7696L18.1699 13L22 17L18.1699 21L17.433 20.2304L19.9351 17.6173H11Z"
+                    fill="white"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="img/adv1.jpg" data-fancybox="about-gallery">
+                  <img class="img-fluid" src="img/adv1.jpg" />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="img/about2.jpg" data-fancybox="about-gallery">
+                  <img class="img-fluid" src="img/about2.jpg" />
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="img/adv1.jpg" data-fancybox="about-gallery">
+                  <img class="img-fluid" src="img/adv1.jpg" />
+                </a>
+              </div>
+            </div>
+            <!-- 
+				  <div class="swiper-pagination"></div>-->
+          </div>
+        </div>
+      </section>
+      <section class="index_product margin-m">
+        <div class="container">
+          <div class="index_product__container">
+            <div class="text">
+              <div class="nav-title">
+                <p>Наша продукция</p>
+                <div class="nav-title_line"></div>
+              </div>
+              <h2 class="basic_title">Наша продукция</h2>
+              <div class="product_text_content classic_content">
+                <p>
+                  Автоматизированные терминалы с программным обеспечением
+                  Spasatel Soft, пришедшие на смену старым зарядным станциям
+                  АЗС, используемых на предприятиях, обеспечивают хранение и
+                  учет индивидуально закрепленного за каждым работником
+                  оборудования, контролируют зарядку индивидуального светильника
+                  и переносного газоанализатора. Каждый автоматизированный
+                  терминал связан с системой управления ламповой обеспечивающей
+                  безопасность труда работников предприятия.
+                </p>
+              </div>
+            </div>
+            <div class="content">
+              <div class="info_tile">
+                <div class="info_tile__item">
+                  <span>Габариты терминала (В х Ш х Г)</span>
+                  <p>1970мм х 940мм х 425мм</p>
+                </div>
+                <div class="info_tile__item">
+                  <span>Габариты ячейки (В х Ш х Г)</span>
+                  <p>220мм х 355мм х 350мм</p>
+                </div>
+                <div class="info_tile__item">
+                  <span>Вес</span>
+                  <p>215кг</p>
+                </div>
+              </div>
+              <div class="info_video">
+                <video
+                  width="600"
+                  height="600"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  style="width: 100%; height: auto; max-width: 1080px"
+                >
+                  <source src="video/fire_cabinet.mp4" type="video/mp4" />
+                  Ваш браузер не поддерживает видео тег.
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="index_interact">
+        <div class="container">
+          <div class="index_interact__info">
+            <div class="nav-title">
+              <p>Интерактивная версия</p>
+              <div class="nav-title_line"></div>
+            </div>
+            <h2 class="basic_title">Интерактивная версия Spasatel Digital</h2>
+            <div class="product_text_content classic_content">
+              <p>
+                Нашей компанией для предприятий горнодобывающей промышленности
+                разработана и внедрена первая в России автоматизированная
+                цифровая ламповая, созданная полностью в Российской Федерации.
+                Наша цифровая ламповая является передовым продуктом в мировой
+                добывающей отрасли, сочетающим в себе оснащение ламповых
+                автоматизированными терминалами выдачи и учета оборудования и
+                использованием программного обеспечения Spasatel Soft.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="index_interact__video">
+          <picture>
+            <source srcset="img/interact-back.jpg" media="(min-width: 992px)" />
+            <source
+              srcset="img/interact-back-tab.jpg"
+              media="(min-width: 551px)"
+            />
+            <img
+              class="img-fluid"
+              src="img/interact-back-mob.jpg"
+              alt="Баннер 1"
+              loading="lazy"
+            />
+          </picture>
+
+          <div class="video-container">
+            <video class="laptop-video" poster="img/video-poster.jpg" controls>
+              <source src="video/test-video.mp4" type="video/mp4" />
+              Ваш браузер не поддерживает видео.
+            </video>
+            <div class="video-overlay"></div>
+
+            <div class="video-play-button">
+              <svg
+                width="80"
+                height="80"
+                viewBox="0 0 80 80"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="40"
+                  cy="40"
+                  r="40"
+                  fill="white"
+                  fill-opacity="0.1"
+                />
+                <path
+                  d="M52 38.268C53.3333 39.0378 53.3333 40.9623 52 41.7321L35.5 51.2583C34.1667 52.0281 32.5 51.0659 32.5 49.5263L32.5 30.4737C32.5 28.9341 34.1667 27.9719 35.5 28.7417L52 38.268Z"
+                  fill="white"
+                />
+              </svg>
+
+              <span>Посмотреть видео</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="index_advantages margin-s">
+        <div class="container">
+          <div class="index_advantages__container">
+            <h3>
+              Переход на современные автоматизированные цифровые решения от
+              нашей компании обеспечит:
+            </h3>
+            <div class="advantages_content">
+              <div class="advantages-swiper-container">
+                <div class="swiper advantages-swiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <a href="img/adv1.jpg" data-fancybox="advantages-gallery">
+                        <img class="img-fluid" src="img/adv1.jpg" />
+                      </a>
+                    </div>
+                    <div class="swiper-slide">
+                      <a href="img/adv1.jpg" data-fancybox="advantages-gallery">
+                        <img class="img-fluid" src="img/adv1.jpg" />
+                      </a>
+                    </div>
+                    <div class="swiper-slide">
+                      <a href="img/adv1.jpg" data-fancybox="advantages-gallery">
+                        <img class="img-fluid" src="img/adv1.jpg" />
+                      </a>
+                    </div>
+                    <div class="swiper-slide empty"></div>
+                  </div>
+                  <div class="advantages-swiper-nav custom-nav">
+                    <div class="swiper-button-prev advantages-swiper-prev">
+                      <svg
+                        width="42"
+                        height="42"
+                        viewBox="0 0 42 42"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          y="42"
+                          width="42"
+                          height="42"
+                          rx="21"
+                          transform="rotate(-90 0 42)"
+                          fill="#B71920"
+                        />
+                        <path
+                          d="M21.7717 28L20.2178 28L20.2178 16.6383L16.9619 19.8126L16 18.8747L21 14L26 18.8747L25.0381 19.8126L21.7717 16.628L21.7717 28Z"
+                          fill="white"
+                        />
+                      </svg>
+                    </div>
+                    <div class="swiper-button-next advantages-swiper-next">
+                      <svg
+                        width="42"
+                        height="42"
+                        viewBox="0 0 42 42"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <rect
+                          x="42"
+                          width="42"
+                          height="42"
+                          rx="21"
+                          transform="rotate(90 42 0)"
+                          fill="#B71920"
+                        />
+                        <path
+                          d="M20.2283 14L21.7822 14L21.7822 25.3617L25.0381 22.1874L26 23.1253L21 28L16 23.1253L16.9619 22.1874L20.2283 25.372L20.2283 14Z"
+                          fill="white"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <!-- 
+				  <div class="swiper-pagination"></div>-->
+                </div>
+              </div>
+              <div class="advantages-tiles">
+                <div class="advantages-tiles_item">
+                  <p>Безопасность</p>
+                  <ul>
+                    <li>
+                      Индивидуальный доступ сотрудника к персональной ячейки со
+                      своим оборудованием по карте/пропуску (RFID метке)
+                    </li>
+                    <li>
+                      Ограничение доступа в получении неисправного или
+                      необслуженного оборудования
+                    </li>
+                    <li>
+                      Автоматический запрет доступа работникам предприятия не
+                      прошедшим предсменный медицинский осмотр, тестирование по
+                      охране труда и др.
+                    </li>
+                  </ul>
+                </div>
+                <div class="advantages-tiles_item">
+                  <p>Удобство использования</p>
+                  <ul>
+                    <li>
+                      Интеграцию с существующими учетными системами
+                      заказчика(табельный учет, наряд-допуск и др.)
+                    </li>
+                    <li>
+                      Формирование отчетов по срокам эксплуатации, гос.поверкам,
+                      проверкам оборудования и др
+                    </li>
+                    <li>
+                      Предупреждение о работниках, не сдавших оборудование после
+                      смены
+                    </li>
+                    <li>
+                      Ведение журнала обслуживания в автоматическом режиме, без
+                      ручной записи
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="index_characteristics">
+        <div class="container">
+          <div class="index_characteristics__container">
+            <h2 style="text-align: center" class="basic_title">
+              Каждый терминал это
+            </h2>
+            <div class="characteristics">
+              <div class="characteristics_item">
+                <div class="characteristics_item__content">
+                  <h3 class="gradient-title">13</h3>
+                  <p>
+                    индивидуальных ячеек хранения и заряда оборудования с
+                    прозрачными дверцами
+                  </p>
+                </div>
+              </div>
+              <div class="characteristics_item">
+                <div class="characteristics_item__content">
+                  <h3 class="gradient-title">2</h3>
+                  <p>
+                    технологические ячейки с металлическими дверцами в нижней
+                    части и сенсорного монитора для управления
+                  </p>
+                </div>
+              </div>
+              <div class="characteristics_item">
+                <div class="characteristics_item__content">
+                  <h3 class="gradient-title">34</h3>
+                  <p>Количество ячеек одного терминала можно увеличить до 34</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img
+          class="characteristics-background"
+          class="img-fluid"
+          src="img/charac-back.png"
+        />
+      </section>
+      <section class="index_order margin-m">
+        <div class="container">
+          <div class="index_order__container">
+            <div class="nav-title">
+              <p>Заказать</p>
+              <div class="nav-title_line"></div>
+            </div>
+            <h2 class="basic_title">Заказать</h2>
+            <div class="index_order_content classic_content">
+              <p>
+                Мы предлагаем Вам несколько вариантов реализации проекта
+                современной автоматизированной цифровой ламповой на Вашем
+                предприятии:
+              </p>
+            </div>
+            <div class="models">
+              <div class="models_item">
+                <h5>Модель 1</h5>
+                <p>Приобретение автоматизированных терминалов с технической поддержкой по отдельному Договору, с возможностью рассрочки</p>
+                <div class="buttons">
+                  <a href="#" class="order"> Заказать </a>
+                  <a href="#">
+                    <svg
+                      width="42"
+                      height="42"
+                      viewBox="0 0 42 42"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="42" height="42" rx="21" fill="#B71920" />
+                      <path
+                        d="M14 21.7717V20.2178H25.3617L22.1874 16.9619L23.1253 16L28 21L23.1253 26L22.1874 25.0381L25.372 21.7717H14Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="models_item">
+                <h5>Модель 2</h5>
+                <p>Оснащение автоматизированными терминалами и программным обеспечением Spasatel Soft за наш счет, с заключением 5-летнего Договора аутсорсинга, включающего в себя поставку горноспасательного, светового оборудования с полным сервисом ламповых и применением рассрочки платежей до 24 месяцев</p>
+                <div class="buttons">
+                  <a href="#" class="order"> Заказать </a>
+                  <a href="#">
+                    <svg
+                      width="42"
+                      height="42"
+                      viewBox="0 0 42 42"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="42" height="42" rx="21" fill="#B71920" />
+                      <path
+                        d="M14 21.7717V20.2178H25.3617L22.1874 16.9619L23.1253 16L28 21L23.1253 26L22.1874 25.0381L25.372 21.7717H14Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="models_item">
+                <h5>Модель 3</h5>
+                <p>Возможен вариант заключения договора на индивидуальных, более подходящих для Вас условиях</p>
+                <div class="buttons">
+                  <a href="#" class="order"> Заказать </a>
+                  <a href="#">
+                    <svg
+                      width="42"
+                      height="42"
+                      viewBox="0 0 42 42"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="42" height="42" rx="21" fill="#B71920" />
+                      <path
+                        d="M14 21.7717V20.2178H25.3617L22.1874 16.9619L23.1253 16L28 21L23.1253 26L22.1874 25.0381L25.372 21.7717H14Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img class="order-background" class="img-fluid" src="img/order-back.png">
+      </section>
+      <section class="index_contacts">
+        <div class="container">
+          <div class="index_contacts__container">
+            <div class="nav-title">
+              <p>Контакты</p>
+              <div class="nav-title_line"></div>
+            </div>
+            <h2 class="basic_title">Контакты</h2>
+            <div class="contacts">
+              <div class="contacts_item">
+                <p>Ламбин Александр Валерьевич</p>
+                <span>Директор</span>
+                <div class="links">
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                </div>
+              </div>
+              <div class="contacts_item">
+                <p>Ламбин Александр Валерьевич</p>
+                <span>Директор</span>
+                <div class="links">
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                </div>
+              </div>
+              <div class="contacts_item">
+                <p>Ламбин Александр Валерьевич</p>
+                <span>Директор</span>
+                <div class="links">
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                  <a href="info@spasateldigital.ru">info@spasateldigital.ru</a> 
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="footer-wrapper">
+      <div class="footer">
+        <div class="container">
+          <div class="footer__container">
+              <p class="footer-copy">© 2025 Все права защищены</p>
+              <div class="footer-links">
+                <a href="page.html" target="_blank">Политика обработки персональных данных</a>
+                <a href="page.html" target="_blank">Согласие на обрабротку персональных данных</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+    <script
+      type="text/javascript"
+      src="js/jquery.mCustomScrollbar.min.js"
+    ></script>
+    <script type="text/javascript" src="js/wow.min.js"></script>
+    <script
+      type="text/javascript"
+      src="js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript" src="js/swiper-bundle.min.js"></script>
+    <script type="text/javascript" src="js/fancybox.umd.js"></script>
+    <script type="text/javascript" src="js/front.js"></script>
+
+  </body>
+</html>

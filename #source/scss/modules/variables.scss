@@ -1,0 +1,123 @@
+// $main-font-color: rgb(80, 80, 80);
+// $main-basic: #79629d;
+// $main-basic-light: #D0CEDC;
+// $main-basic-dark: #533682;
+// $main-basic-mat: #8e8aa7;
+// $blue: #00A0E3;
+// $grey: #656565;
+// $white: #ffffff;
+// $black: #000000;
+
+:root {
+    --black:#000;
+    --gray:rgba(20, 20, 20, 1);
+    --red:#B71920;
+    --white:#fff;
+    --white-10:rgba(255, 255, 255, 0.10);
+    --white-30:rgba(255, 255, 255, 0.3);
+    --white-50:rgba(255, 255, 255, 0.5);
+}
+
+.margin-s {
+    margin-bottom: 6.25rem;
+}
+
+.margin-m {
+    margin-bottom: 12.5rem;
+}
+
+.nav-title {
+    margin-bottom: 1.9rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    a {
+        font-size: 14px;
+        color: var(--white);
+        opacity: 1;
+        text-wrap: nowrap;
+        margin: 0;
+        transition: opacity 0.3s ease;
+        &:hover {
+            opacity: 0.7;
+        }
+    }
+    span {
+        font-size: 14px;
+        color: var(--white);
+        opacity: 0.5;
+        text-wrap: nowrap;
+        margin: 0;
+    }
+    p {
+        font-size: 14px;
+        color: var(--white);
+        opacity: 0.5;
+        text-wrap: nowrap;
+        margin: 0;
+    }
+    &_line {
+        width: 255%;
+        height: 1px; 
+        background-color: var(--white);
+        opacity: 0.2;
+    }
+}
+
+.custom-nav {
+    display: flex;
+    gap:1.25rem;
+    .swiper-button-prev, .swiper-button-next {
+        position: relative;
+        margin-top: 0;
+        top: auto;
+        left: auto;
+        bottom: auto;
+        right: auto;
+        width: auto;
+        height: auto;
+        &::after {
+            display: none;
+        }
+    }
+}
+
+.basic_title {
+    color: var(--white);
+    font-size: 4.375rem;
+    margin-bottom: 4.375rem;
+    &.sm-title {
+        font-size: 2.5rem;
+    }
+    @media (max-width:991px) {
+        font-size: 3.125rem;
+        margin-bottom: 3.75rem;
+        &.sm-title {
+        font-size: 2.5rem;
+        }
+    }
+    @media (max-width:768px) {
+        font-size: 2.75rem;
+        margin-bottom: 3.25rem;
+        &.sm-title {
+        font-size: 2rem;
+        }
+    }
+    @media (max-width:390px) {
+        font-size: 1.5rem;
+        margin-bottom: 2.5rem;
+        &.sm-title {
+        font-size: 1.5rem;
+        }
+    }
+    
+}
+
+.classic_content {
+    display: flex;
+      flex-direction: column;
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 400;
+      margin-bottom: 6.25rem;
+  }
